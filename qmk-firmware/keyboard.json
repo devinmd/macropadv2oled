@@ -1,0 +1,53 @@
+{
+    "manufacturer": "devin drako keyboard",
+    "keyboard_name": "devin macropadv2oled",
+    "maintainer": "devinmd",
+    "bootloader": "stm32-dfu",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "encoder": true,
+        "mousekey": true,
+        "nkro": true,
+        "oled": true
+    },
+    "matrix_pins": {
+        "cols": ["A14", "A5"],
+        "rows": ["B9", "A6", "B8"]
+    },
+    "bootmagic": {
+        "matrix": [1, 1]
+    },
+    "processor": "STM32F072",
+    "url": "",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x0001",
+        "vid": "0x4444"
+    },
+    "encoder": {
+        "enabled": true,
+        "rotary": [
+            { "pin_a": "B4", "pin_b": "B5", "resolution": 2 },
+            { "pin_a": "B12", "pin_b": "B13", "resolution": 2 }
+        ]
+    },
+    "i2c": {
+        "enabled": true,
+        "pin_scl": "B6",
+        "pin_sda": "B7"
+    },
+    "layouts": {
+        "LAYOUT_3x2": {
+            "layout": [
+                { "matrix": [0, 0], "x": 0, "y": 0 },
+                { "matrix": [0, 1], "x": 1, "y": 0 },
+                { "matrix": [1, 0], "x": 0, "y": 1 },
+                { "matrix": [1, 1], "x": 1, "y": 1 },
+                { "matrix": [2, 0], "x": 2, "y": 1 },
+                { "matrix": [2, 1], "x": 3, "y": 1 }
+            ]
+        }
+    }
+}
